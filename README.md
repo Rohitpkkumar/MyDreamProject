@@ -1,0 +1,1 @@
+Hello, guys this is the project i am making to pracice my backend pratical without using AI.
